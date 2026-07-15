@@ -11,7 +11,7 @@ const PORT = Number(process.env.PORT || 3002);
 const HOST = process.env.HOST || "0.0.0.0";
 const LATEXCOM_SECRET = process.env.LATEXCOM_SECRET || "";
 const MAX_REQUEST_BYTES = 25 * 1024 * 1024;
-const COMPILE_TIMEOUT_MS = 60000;
+const COMPILE_TIMEOUT_MS = 6000000;
 
 let compilationCounter = 0;
 
