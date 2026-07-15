@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/api/healthz" },
+    { "source": "/healthz", "destination": "/api/healthz" },
+    { "source": "/compile", "destination": "/api/compile" },
+    { "source": "/latexCom", "destination": "/api/latexCom" },
+    { "source": "/latexcom", "destination": "/api/latexCom" }
+  ]
+}
